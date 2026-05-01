@@ -1,0 +1,52 @@
+<div class="bc-shell" data-role="blockchain-card">
+  <div class="bc-topbar">
+    <div class="bc-brand-title">
+      <img class="bc-logo" src="__TOYCHAIN_LOGO_SRC__" alt="Toychain logo">
+      <div class="bc-title-group">
+        <h1 class="bc-title">Toychain Explorer</h1>
+        <p class="bc-subtitle">Accepted blocks are laid out by block height and move downward as more nodes adopt them.<br>Click a block to inspect its metadata, transactions and state.</p>
+      </div>
+    </div>
+    <div class="bc-side-panel">
+      <div class="bc-badge" data-role="mode-badge">Static snapshot</div>
+    </div>
+  </div>
+
+  <div class="bc-visuals" style="--bc-top-lane:__TOP_LANE__%; --bc-bottom-lane:__BOTTOM_LANE__%;">
+    <div class="bc-stats-row">
+      <div class="bc-stats">
+        <div class="bc-stat"><span class="bc-stat__label">Nodes</span><span class="bc-stat__value" data-role="nodes">0</span></div>
+        <div class="bc-stat"><span class="bc-stat__label">Visible blocks</span><span class="bc-stat__value" data-role="blocks">0</span></div>
+        <div class="bc-stat"><span class="bc-stat__label">Txs</span><span class="bc-stat__value" data-role="transactions">0</span></div>
+      </div>
+      <div class="bc-controls-card">
+        <div class="bc-toolbar__actions">
+          <button class="bc-button" type="button" data-action="toggle">Pause</button>
+          <button class="bc-button" type="button" data-action="restart">Restart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="bc-slider-row">
+      <span class="bc-slider-row__label">Timeline</span>
+      <input class="bc-slider" type="range" min="0" max="0" step="1" value="0" data-role="slider" aria-label="Experiment time">
+      <span class="bc-slider-row__value" data-role="end-time">0</span>
+    </div>
+
+    <div class="bc-chart__side" aria-hidden="true">
+      <div class="bc-chart__side-inner">
+        <div class="bc-chart__marker bc-chart__marker--top">0%</div>
+        <div class="bc-chart__y-label">Adoption level</div>
+        <div class="bc-chart__marker bc-chart__marker--bottom">100%</div>
+      </div>
+    </div>
+
+    <div class="bc-stage-wrap">
+      <svg class="bc-stage" viewBox="0 0 __STAGE_WIDTH__ __STAGE_HEIGHT__" preserveAspectRatio="xMidYMid meet" data-role="stage"></svg>
+      <div class="bc-tooltip" data-role="tooltip" aria-hidden="true"></div>
+    </div>
+
+    <div class="bc-axis" aria-hidden="true" data-role="axis"></div>
+    <div class="bc-chart__x-label">Block height</div>
+  </div>
+</div>
