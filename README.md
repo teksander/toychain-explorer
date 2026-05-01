@@ -2,6 +2,10 @@
 
 This is an easy-to-use block explorer for Toychain. It was fully generated using GPT-5.5.
 
+## Example
+
+![Toychain Block Explorer example](demo.png)
+
 ## Requirements
 
 None, just run the python server and have Toychain nodes publish their blocks to the server.
@@ -23,4 +27,3 @@ Open `http://127.0.0.1:8765` in a browser.
 ```python
 node = Node(id, host, port, consensus, publish=True, explorer_url="http://127.0.0.1:8765")
 ```
-
